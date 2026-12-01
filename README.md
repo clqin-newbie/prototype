@@ -31,7 +31,8 @@ Python ≥ 3.8 recommended.
 ├── template
 │   └── template.csv       # Template library: atom_num, unique_site, element_num, structure_str (poscar)
 ├── results                 # Default output folder for generated structures
-└── substitute.py          # Main substitution class and helper functions
+├── sub.py          # Main substitution class and helper functions
+└── main.py       # Main python
 ```
 
 ## Template CSV Format
@@ -46,7 +47,7 @@ Python ≥ 3.8 recommended.
 ## Quick Usage
 
 ```
-from substitute import Substitute
+from sub import Substitute
 
 sub = Substitute(max_atom=30)
 
